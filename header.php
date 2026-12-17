@@ -1,5 +1,5 @@
 <?php
-$lastrelease = '0.22.0';
+$lastrelease = '0.22.1';
 $demorelease = '0.21.5';
 if (! isset ($bodyId))
 	$bodyId = 'IndexPage';
